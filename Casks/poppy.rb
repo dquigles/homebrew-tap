@@ -1,6 +1,6 @@
 cask "poppy" do
-  version "0.1.2"
-  sha256 "5b37244f8bf93b5cc172e6de2178fca02014dbe2ebe06d25c856fc89f8d212e9"
+  version "0.1.4"
+  sha256 "84bfb0953e04c676979c2cdc4bd994c0a916973bb724b081ea262cb5a3b729a5"
 
   url "https://github.com/dquigles/poppy/releases/download/v#{version}/Poppy-#{version}.dmg"
   name "Poppy"
@@ -24,5 +24,6 @@ cask "poppy" do
     "~/Library/HTTPStorages/io.github.dquigles.poppy",
     "~/Library/Preferences/io.github.dquigles.poppy.plist",
     "~/Library/Saved Application State/io.github.dquigles.poppy.savedState",
+    "~/Library/WebKit/io.github.dquigles.poppy",
   ]
 end
